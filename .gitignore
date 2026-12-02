@@ -1,3 +1,6 @@
 _site/
-.DS_store
-vendor/*
+.DS_Store
+vendor/
+.bundle/
+.sass-cache/
+.jekyll-cache/
